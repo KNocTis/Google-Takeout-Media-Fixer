@@ -1,0 +1,17 @@
+{
+  "name": "google-takeout-fixer",
+  "version": "1.0.0",
+  "description": "Fix Google Takeout photo files: rename .ARW to .jpg and restore EXIF data",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "fix": "node index.js"
+  },
+  "dependencies": {
+    "exiftool-vendored": "^25.0.0",
+    "glob": "^10.3.10"
+  },
+  "keywords": ["google-takeout", "exif", "photo", "metadata"],
+  "author": "[author_name]",
+  "license": "MIT"
+}
